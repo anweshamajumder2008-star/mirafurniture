@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Mira Furniture</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&display=swap"><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="loader" aria-hidden="true"><div style="text-align:center"><svg class="logo" viewBox="0 0 56 56"><path class="l-arch" d="M10 50V26a18 18 0 0 1 36 0v24"/><path class="l-m" d="M19 42V25l9 11 9-11v17"/><path class="l-floor" d="M5 50h46"/><circle class="l-dot" cx="28" cy="14.5" r="1.7"/></svg><div class="wm"><b>MIRA</b><i>Furniture &amp; Makers</i></div></div></div>
+<main data-page="home">
+<section class="hero">
+  <canvas id="heroCanvas" aria-label="A living room furnished with a Mira sofa, armchair and coffee table"></canvas>
+  <div class="wrap hero-in">
+    <p class="kicker">Solid-wood furniture &middot; Made to order</p>
+    <h1 class="split">Rooms worth coming home to.</h1>
+    <p class="lede">Sofas, beds, tables and cabinets drawn for your room and built by hand, one at a time, from European oak, walnut, ash and teak.</p>
+    <div class="row"><a class="btn solid mag" href="collections.html">Explore the collections <span class="arr">&rarr;</span></a><a class="btn ghost mag" href="commission.html">Commission a piece</a></div>
+  </div>
+  <div class="hero-meta"><b>Tova Sofa</b>European oak &amp; moss wool<br><span class="scrollcue">Scroll <i></i></span></div>
+</section>
+<div class="marquee" aria-hidden="true"><div class="track" id="mq"></div></div>
+
+<section class="band"><div class="wrap">
+  <p class="kicker rv">The Mira idea</p>
+  <p class="statement" data-scrub style="margin-top:26px">Every piece begins as a drawing and ends with the name of the person who built it, burned into the underside. In between, nothing is hurried and nothing is hidden.</p>
+  <div class="pillars">
+    <div class="rv"><h3>Drawn for your room</h3><p>You get a dimensioned drawing within three days. Sizes shift up to fifteen per cent at no cost, so a piece fits the wall it is meant for.</p></div>
+    <div class="rv" style="--d:.12s"><h3>Joined, never screwed</h3><p>Mortise and tenon, dovetail, cross halving. Our frames hold because the wood holds itself, and they come apart for moving house without losing strength.</p></div>
+    <div class="rv" style="--d:.24s"><h3>Finished by hand</h3><p>Five coats of oil and wax, rubbed in by one person. The surface is made to be touched, and to be touched up when it shows a life.</p></div>
+  </div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <div class="head rv"><div><span class="kicker">Collections</span><h2>Six rooms, <span class="it">one workshop</span></h2></div><a class="link" href="collections.html">Choose a room</a></div>
+  <div class="acc rv" id="acc"></div>
+</div></section>
+
+<section class="band" style="background:var(--bg2);border-block:1px solid var(--line)"><div class="wrap">
+  <div class="head rv"><div><span class="kicker">On the bench this month</span><h2>Pieces people <span class="it">keep asking for</span></h2></div><a class="link" href="all.html">All 24 pieces</a></div>
+  <div class="grid" id="featured"></div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <div class="head rv"><div><span class="kicker">Timber</span><h2>Four woods, chosen for <span class="it">how they age</span></h2></div><p>Every design is available in every timber. Choose one to see the whole range in it.</p></div>
+  <div class="timbers" id="timbers"></div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <div class="stats rv">
+    <div><b data-count="24">24</b><span>Designs in the collection, each drawn in the workshop</span></div>
+    <div><b data-count="4">4</b><span>Makers, sharing one workshop and one standard</span></div>
+    <div><b data-count="5">5</b><span>Hand-rubbed coats of oil and wax on every surface</span></div>
+  </div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <div class="head rv"><div><span class="kicker">How an order works</span><h2>From sketch <span class="it">to your floor</span></h2></div></div>
+  <div class="process rv">
+    <div><h3>Choose</h3><p>Pick a piece, a timber and an upholstery. Or send us a brief for something that does not exist yet.</p></div>
+    <div><h3>Draw</h3><p>Within three days you receive a dimensioned drawing to hold against your room.</p></div>
+    <div><h3>Make</h3><p>One maker builds your piece from start to finish and sends photographs from the bench.</p></div>
+    <div><h3>Deliver</h3><p>Two of us carry it in, place it where you want it and take the packaging away.</p></div>
+  </div>
+</div></section>
+
+<section class="band cta"><div class="wrap">
+  <span class="kicker">Commissions</span>
+  <h2>Have something <span class="it">specific</span> in mind?</h2>
+  <p class="muted" style="max-width:34em;margin:0 auto 36px">A window seat, a library wall, a table for twelve. Tell us the room and how you live in it, and we will draw it.</p>
+  <div class="row"><a class="btn solid mag" href="commission.html">Start a commission <span class="arr">&rarr;</span></a><a class="btn ghost mag" href="atelier.html">Meet the makers</a></div>
+</div></section>
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script><script src="mira.js"></script>
+
+</body></html>

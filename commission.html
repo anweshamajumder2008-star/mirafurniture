@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="claude:viewport-fit-sides" content="cover">
+<title>Commission · Mira Furniture</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&display=swap"><link rel="stylesheet" href="style.css"></head>
+<body>
+<main data-page="commission">
+<div class="wrap">
+  <section class="pagehead"><p class="kicker rv">Commission</p><h1 class="split">A piece made for one room.</h1><p class="rv">Tell us the room, the size and how you live in it. We turn it into a brief, then a drawing. Custom work usually starts around ₹25,000 and takes ten to fourteen weeks.</p></section>
+  <div class="split2" style="padding-bottom:120px">
+    <div>
+      <form class="form" id="commForm" novalidate>
+        <div class="two"><label for="cName">Your name<input id="cName" required placeholder="e.g. Anaya Rao" autocomplete="name"></label><label for="cRoom">Which room?<select id="cRoom"></select></label></div>
+        <div class="two"><label for="cPiece">What kind of piece?<input id="cPiece" placeholder="A window seat with storage"></label><label for="cWood">Timber<select id="cWood"></select></label></div>
+        <div class="two"><label for="cSize">Rough size (W × D × H, mm)<input id="cSize" placeholder="1800 × 450 × 450"></label><label for="cBudget">Budget<select id="cBudget"><option>₹25,000 – ₹50,000</option><option selected>₹50,000 – ₹1,00,000</option><option>₹1,00,000 – ₹2,00,000</option><option>Above ₹2,00,000</option></select></label></div>
+        <label for="cNotes">Anything else we should know?<textarea id="cNotes" placeholder="Who uses it, what sits on it, what it stands next to"></textarea></label>
+        <div class="row"><button class="btn solid" type="submit">Prepare my brief <span class="arr">&rarr;</span></button></div>
+        <p class="note" id="formErr" hidden>Add your name and the kind of piece, so we know who it is for and what to draw.</p>
+      </form>
+      <div id="briefOut" hidden style="margin-top:44px"><h3>Your brief</h3><p class="note" style="margin:8px 0 16px">Copy this and send it to the workshop. Nothing has been sent yet.</p><div class="brief" id="briefText"></div><div class="row" style="margin-top:18px"><button class="btn ghost" type="button" id="copyBrief">Copy brief</button></div></div>
+    </div>
+    <div><ol class="steps">
+      <li class="rv"><h3>Brief</h3><p>You tell us about the room. A few lines and rough measurements are enough.</p></li>
+      <li class="rv"><h3>Drawing</h3><p>Within five days you receive a dimensioned drawing and a fixed price.</p></li>
+      <li class="rv"><h3>Making</h3><p>A 30% deposit starts the work. You get photographs from the bench at each stage.</p></li>
+      <li class="rv"><h3>Delivery</h3><p>We carry it in, place it, and oil it one last time on site.</p></li>
+    </ol></div>
+  </div>
+</div>
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script><script src="mira.js"></script>
+</body></html>
